@@ -2087,7 +2087,7 @@ const unsigned char pixel_data[] = {
     0x00,    0x00,    0x00,    0x00,    0x00,    0x00,    0x00,    0x00,    0x00,
 };
 
-const tImage image = {
+const tImage hokie8BPP_UNCOMP = {
     IMAGE_FMT_8BPP_UNCOMP,
     181,
     181,

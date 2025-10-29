@@ -2,8 +2,8 @@
 Converts custom images to pixel and palette format for MSP432 format
 
 # Getting Started
-1) You will nee Python installed
-2) Optional (but recommended) create a virtual environment. There are many ways to do this (chatGPT/Copilot can instruct you.
+1) You will need Python installed
+2) Optional (but recommended) create a virtual environment. There are many ways to do this (chatGPT/Copilot can instruct you).
   - Method 1:
       a) Open VS code
       b) In a new terminal, run the python command "py -3.11 -m - venv image_venv". Note: you do NOT have to use version 3.11, I just have two version on my comupter            and prefer using 3.11.
